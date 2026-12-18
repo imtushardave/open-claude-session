@@ -3,3 +3,4 @@ main { max-width: 420px; padding: 24px; text-align: center; }
 h1 { font-size: 20px; font-weight: 600; }
 .btn { display: inline-block; padding: 10px 18px; border-radius: 8px; background: #1f1e1d; color: #fff; text-decoration: none; }
 .btn.secondary { background: transparent; color: #1f1e1d; border: 1px solid #c8c5bd; }
+[hidden] { display: none !important; }
